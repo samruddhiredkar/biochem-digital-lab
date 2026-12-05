@@ -1,6 +1,6 @@
 # 🧬 BioChem Digital Lab 3D
 
-[![Live Demo](https://img.shields.io/badge/demo-Live%20View-success)](#) *(<- Add your Vercel/GitHub Pages link here!)*
+[![Live Demo]([https://img.shields.io/badge/demo-Live%20View-success](https://samruddhiredkar.github.io/biochem-digital-lab/))](#) *(<- Add your Vercel/GitHub Pages link here!)*
 
 BioChem Digital Lab 3D is a highly interactive, WebGL-powered web application that allows users to search for chemical compounds and render their 3D molecular structures in real-time. 
 
